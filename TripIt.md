@@ -2,7 +2,7 @@
 
 Our goal is to make it easy for people to find partners to their trip. 
 
-* The user can make his own profile, and edit it as much as like in the "Profile".
+* The user can make his own profile, and edit it as much as like in the "[Profile](https://github.com/Itaysim7/Tripit-App/wiki/Profile-Page)".
 
 * The user can create new posts in the "Upload new post".
 
